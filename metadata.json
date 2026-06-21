@@ -1,0 +1,6 @@
+{
+  "name": "Twins Cafe & Restaurant",
+  "description": "Twins Cafe & Restaurant in Durgapur - A cozy pocket-friendly hangout spot serving delicious veg and non-veg food.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
